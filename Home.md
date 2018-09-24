@@ -63,7 +63,7 @@ OPTIONS:
 
        -V --version
               Version. Display the version number and compilation options then
-              quit.
+              quit.https://github.com/manuja1999/unix-and-shell-programming-16CS33/commit/7dc949d362c2112ad611f0636ebe687416d72d54
 
        -# --fast --best
               Regulate  the  speed of compression using the specified digit #,
