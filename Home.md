@@ -72,6 +72,5 @@ OPTIONS:
               pression method (best  compression).   The  default  compression
               level is -6 (that is, biased towards high compression at expense
               of speed).
-![](https://www.dropbox.com/s/c7tts6t6owrjyaw/-v%20%282%29.PNG?dl=0)
-![](https://www.dropbox.com/s/s45lni36m9jccx2/-V.PNG?dl=0)
+
 
