@@ -55,7 +55,7 @@ OPTIONS:
                   gunzip -S "" *       (*.* for MSDOS)
 
               Previous versions of gzip used the .z suffix. This  was  changed
-              to avoid a conflict with pack(1).
+              to avoid a conflict with pack(1).https://github.com/manuja1999/unix-and-shell-programming-16CS33/commit/30d1413a22d29b1ac8815c52e6daf9b0b6a85a25
 
         -v --verbose
               Verbose. Display the name and percentage reduction for each file
