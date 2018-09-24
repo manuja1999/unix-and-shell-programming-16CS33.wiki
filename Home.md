@@ -71,6 +71,6 @@ OPTIONS:
               (less  compression)  and -9 or --best indicates the slowest com‐
               pression method (best  compression).   The  default  compression
               level is -6 (that is, biased towards high compression at expense
-              of speed).
+              of speed).https://github.com/manuja1999/unix-and-shell-programming-16CS33/commit/30d1413a22d29b1ac8815c52e6daf9b0b6a85a25
 
 
